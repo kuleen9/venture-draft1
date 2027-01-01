@@ -26,10 +26,11 @@ The Kokoro model downloads into `models/` on first use.
 |---|---|
 | `.\.venv\Scripts\python.exe pipeline\preview.py` | Character review sheets in `build/` |
 | `.\.venv\Scripts\python.exe pipeline\voice.py` | `script.txt` spoken, in `build/voice.wav` |
+| `.\.venv\Scripts\python.exe pipeline\lipsync.py --preview` | Mouth timings in `build/mouth.json`, plus a rough preview video |
 
 The voice and speed are set in `config.toml`.
 
 ## Status
 
-Setup, character (Nodi, see `character/concept.md`) and voice are done. Lip sync and
-render are not finished yet.
+Setup, character (Nodi, see `character/concept.md`), voice and lip sync are done.
+The render is not finished yet.
