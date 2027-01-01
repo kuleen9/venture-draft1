@@ -23,3 +23,17 @@ speed = 1.0
 # Applied at the render stage. The true-peak ceiling keeps it from clipping.
 loudness_lufs = -14
 true_peak_db = -1.5
+
+# Nodi starts neutral. Each entry changes the expression when the voice reaches
+# those words (matched against script.txt) and holds until the next entry.
+[[expressions]]
+at = "billions of times"
+expression = "surprised"
+
+[[expressions]]
+at = "So a games chip"
+expression = "neutral"
+
+[[expressions]]
+at = "Nvidia"
+expression = "sceptical"

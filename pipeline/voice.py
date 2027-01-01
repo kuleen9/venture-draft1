@@ -6,6 +6,7 @@
 To fix a pronunciation, write it inline in the script: [word](/phonemes/)
 """
 import argparse
+import json
 import os
 
 from art import ROOT, load_config
@@ -17,6 +18,7 @@ os.environ["HF_HUB_DISABLE_SYMLINKS_WARNING"] = "1"
 
 import numpy as np
 import soundfile
+import torch
 from kokoro import KPipeline
 
 SAMPLE_RATE = 24000
@@ -35,10 +37,17 @@ def pipeline_for(voice):
 
 
 def synthesize(text, voice, speed):
-    """Return (audio as float32, phonemes)."""
-    results = list(pipeline_for(voice)(text, voice=voice, speed=speed, split_pattern=r"\n+"))
+    """Return (audio as float32, phonemes, words with start and end times)."""
+    model = pipeline_for(voice)  # load first, so loading cannot disturb the seed
+    torch.manual_seed(0)  # Kokoro adds random noise; this makes reruns identical
+    results = list(model(text, voice=voice, speed=speed, split_pattern=r"\n+"))
     audio = np.concatenate([r.audio.numpy() for r in results])
-    return audio, " ".join(r.phonemes for r in results)
+    words, offset = [], 0.0
+    for r in results:
+        words += [{"word": t.text, "start": round(offset + t.start_ts, 3), "end": round(offset + t.end_ts, 3)}
+                  for t in r.tokens if t.start_ts is not None and t.end_ts is not None]
+        offset += len(r.audio) / SAMPLE_RATE
+    return audio, " ".join(r.phonemes for r in results), words
 
 
 def save(path, audio):
@@ -62,8 +71,10 @@ def main():
     jobs = ([(v, build / "samples" / f"{v}.wav") for v in args.samples] if args.samples
             else [(settings["name"], build / "voice.wav")])
     for voice, path in jobs:
-        audio, phonemes = synthesize(text, voice, settings["speed"])
+        audio, phonemes, words = synthesize(text, voice, settings["speed"])
         save(path, audio)
+        if not args.samples:  # the render uses these to time expression changes
+            (build / "words.json").write_text(json.dumps(words, indent=1), encoding="utf-8")
         print(f"  {phonemes}")
 
 

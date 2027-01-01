@@ -36,6 +36,7 @@ def run_rhubarb():
     subprocess.run(
         [str(ROOT / CONFIG["tools"]["rhubarb"]), "--quiet",
          "--recognizer", "pocketSphinx", "--extendedShapes", "GHX",
+         "--threads", "1",  # more threads make the timings vary between runs
          "--dialogFile", str(dialog_file()), "--exportFormat", "json",
          "--output", str(CUES), str(WAV)],
         check=True,

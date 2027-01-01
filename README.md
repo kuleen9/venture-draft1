@@ -22,15 +22,22 @@ The Kokoro model downloads into `models/` on first use.
 
 ## Use
 
-| Command | Result |
+Make the video from `script.txt`:
+
+```powershell
+.\.venv\Scripts\python.exe make_video.py
+```
+
+The result is `build/video.mp4` (1920x1080, H.264 and AAC).
+
+To run one step, or to review the artwork:
+
+| Command (with `.\.venv\Scripts\python.exe`) | Result |
 |---|---|
-| `.\.venv\Scripts\python.exe pipeline\preview.py` | Character review sheets in `build/` |
-| `.\.venv\Scripts\python.exe pipeline\voice.py` | `script.txt` spoken, in `build/voice.wav` |
-| `.\.venv\Scripts\python.exe pipeline\lipsync.py --preview` | Mouth timings in `build/mouth.json`, plus a rough preview video |
+| `pipeline\preview.py` | Character review sheets in `build/` |
+| `pipeline\voice.py` | `build/voice.wav` and word timings |
+| `pipeline\lipsync.py --preview` | Mouth timings, plus a rough close-up video |
+| `pipeline\render.py` | `build/video.mp4` from the two steps above |
 
-The voice and speed are set in `config.toml`.
-
-## Status
-
-Setup, character (Nodi, see `character/concept.md`), voice and lip sync are done.
-The render is not finished yet.
+`config.toml` sets the voice and speed, the words where Nodi changes expression,
+and the loudness. The character is Nodi; see `character/concept.md`.
