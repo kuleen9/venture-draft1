@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+
+# Downloaded tool binaries and models
+tools/
+models/
+
+# Generated output
+build/
+*.wav
+*.mp4

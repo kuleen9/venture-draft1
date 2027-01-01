@@ -1,0 +1,18 @@
+# Python 3.12 only: Kokoro does not support 3.13 or later.
+kokoro==0.9.4
+misaki[en]==0.9.4
+# Keep torch below 2.15: spacy-curated-transformers (used by misaki) calls
+# torch.jit.script, which torch 2.16.0 no longer exposes.
+torch==2.14.1
+transformers==5.27.1
+huggingface_hub==2.9.0
+spacy==3.8.21
+spacy-curated-transformers==0.3.1
+curated-transformers==0.1.1
+espeakng-loader==0.2.4
+phonemizer-fork==3.3.2
+numpy==2.6.0
+soundfile==0.14.0
+resvg-py==0.6.0
+pillow==13.0.0
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl

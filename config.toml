@@ -1,0 +1,14 @@
+[video]
+width = 1920
+height = 1080
+fps = 24
+
+[tools]
+# Relative paths are resolved from the project folder.
+rhubarb = "tools/rhubarb/rhubarb.exe"
+# A bare name is looked up on PATH.
+ffmpeg = "ffmpeg"
+
+[paths]
+models = "models"
+build = "build"
