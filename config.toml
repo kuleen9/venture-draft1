@@ -2,6 +2,7 @@
 width = 1920
 height = 1080
 fps = 24
+background = "#f4f1ea"
 
 [tools]
 # Relative paths are resolved from the project folder.

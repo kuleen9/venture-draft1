@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <!-- Nodi: body and head. Eyes and mouth are separate files on this canvas. -->
+  <g stroke="#26213a" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- tail -->
+    <path d="M 860 930 C 720 990 600 960 560 850 C 640 890 730 880 850 820 Z" fill="#ff9fba"/>
+
+    <!-- feet -->
+    <ellipse cx="875" cy="1012" rx="72" ry="36" fill="#ff9fba"/>
+    <ellipse cx="1045" cy="1012" rx="72" ry="36" fill="#ff9fba"/>
+
+    <!-- body -->
+    <path d="M 830 650 C 780 760 770 900 820 990 C 900 1032 1020 1032 1100 990 C 1150 900 1140 760 1090 650 Z" fill="#ff9fba"/>
+    <path d="M 895 760 C 860 830 860 920 895 975 C 935 992 985 992 1025 975 C 1060 920 1060 830 1025 760 Z" fill="#ffd0dc" stroke="none"/>
+
+    <!-- arm at rest -->
+    <path d="M 838 755 C 775 785 750 845 778 900" fill="none" stroke-width="64"/>
+    <path d="M 838 755 C 775 785 750 845 778 900" fill="none" stroke="#ffb3c8" stroke-width="36"/>
+
+    <!-- holding arm and hand: ink first, then fill, so there is no seam -->
+    <path d="M 1082 755 C 1125 785 1160 820 1180 862" fill="none" stroke-width="64"/>
+    <circle cx="1184" cy="868" r="45" fill="#26213a" stroke="none"/>
+    <path d="M 1082 755 C 1125 785 1160 820 1180 862" fill="none" stroke-width="36" stroke="#ffb3c8"/>
+    <circle cx="1184" cy="868" r="31" fill="#ffb3c8" stroke="none"/>
+
+    <!-- head group, tilted; eye and mouth files must use the same transform -->
+    <g transform="rotate(-4 960 660)">
+      <!-- gill stalks -->
+      <g fill="none">
+        <path d="M 720 300 Q 640 230 570 175" stroke-width="62"/>
+        <path d="M 680 440 Q 580 405 485 420" stroke-width="62"/>
+        <path d="M 720 560 Q 640 590 580 660" stroke-width="62"/>
+        <path d="M 1200 300 Q 1280 230 1350 175" stroke-width="62"/>
+        <path d="M 1240 440 Q 1340 405 1435 420" stroke-width="62"/>
+        <path d="M 1200 560 Q 1280 590 1340 660" stroke-width="62"/>
+        <g stroke="#e8568a" stroke-width="34">
+          <path d="M 720 300 Q 640 230 570 175"/>
+          <path d="M 680 440 Q 580 405 485 420"/>
+          <path d="M 720 560 Q 640 590 580 660"/>
+          <path d="M 1200 300 Q 1280 230 1350 175"/>
+          <path d="M 1240 440 Q 1340 405 1435 420"/>
+          <path d="M 1200 560 Q 1280 590 1340 660"/>
+        </g>
+      </g>
+
+      <!-- gill nodes: kept large so they still read in a small thumbnail -->
+      <g fill="#ffd166" stroke-width="16">
+        <circle cx="560" cy="168" r="70"/>
+        <circle cx="468" cy="422" r="70"/>
+        <circle cx="568" cy="672" r="70"/>
+        <circle cx="1360" cy="168" r="70"/>
+        <circle cx="1452" cy="422" r="70"/>
+        <circle cx="1352" cy="672" r="70"/>
+      </g>
+
+      <!-- head -->
+      <ellipse cx="960" cy="430" rx="335" ry="270" fill="#ffb3c8"/>
+
+      <!-- cheeks and nostrils -->
+      <g fill="#ff8fae" stroke="none">
+        <ellipse cx="715" cy="515" rx="52" ry="30"/>
+        <ellipse cx="1205" cy="515" rx="52" ry="30"/>
+      </g>
+      <g fill="#26213a" stroke="none">
+        <circle cx="936" cy="462" r="7"/>
+        <circle cx="984" cy="462" r="7"/>
+      </g>
+    </g>
+  </g>
+</svg>

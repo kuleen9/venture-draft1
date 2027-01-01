@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs><clipPath id="inside"><path d="M 862 522 Q 960 504 1058 522 Q 1054 648 960 654 Q 866 648 862 522 Z"/></clipPath></defs>
+<g stroke="#26213a" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(-4 960 660)">
+<path d="M 862 522 Q 960 504 1058 522 Q 1054 648 960 654 Q 866 648 862 522 Z" fill="#5a1f38" stroke="none"/>
+<g clip-path="url(#inside)">
+<path d="M 840 480 L 1080 480 L 1080 536 Q 960 548 840 536 Z" fill="#fff" stroke="none"/><ellipse cx="960" cy="654" rx="76" ry="50" fill="#ff7d8c" stroke="none"/>
+</g>
+<path d="M 862 522 Q 960 504 1058 522 Q 1054 648 960 654 Q 866 648 862 522 Z" fill="none"/>
+</g>
+</g>
+</svg>

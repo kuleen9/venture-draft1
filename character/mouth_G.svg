@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<g stroke="#26213a" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(-4 960 660)">
+<path d="M 884 534 Q 960 520 1036 534 Q 1026 590 960 594 Q 894 590 884 534 Z" fill="#5a1f38"/>
+<path d="M 908 532 Q 960 523 1012 532 L 1008 574 Q 960 584 912 574 Z" fill="#fff" stroke-width="8"/>
+<path d="M 894 578 Q 960 556 1026 578 Q 1008 612 960 612 Q 912 612 894 578 Z" fill="#f0698c" stroke-width="12"/>
+</g>
+</g>
+</svg>

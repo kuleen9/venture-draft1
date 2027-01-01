@@ -22,4 +22,7 @@ The Kokoro model downloads into `models/` on first use.
 
 ## Status
 
-Setup is done. The character, voice, lip sync and render stages are not built yet.
+Setup and the character (Nodi, see `character/concept.md`) are done. Voice, lip sync
+and render are not built yet.
+
+`python pipeline/preview.py` rebuilds the character review sheets in `build/`.

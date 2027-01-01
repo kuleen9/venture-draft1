@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs><clipPath id="inside"><path d="M 880 528 Q 960 512 1040 528 Q 1034 628 960 634 Q 886 628 880 528 Z"/></clipPath></defs>
+<g stroke="#26213a" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(-4 960 660)">
+<path d="M 880 528 Q 960 512 1040 528 Q 1034 628 960 634 Q 886 628 880 528 Z" fill="#5a1f38" stroke="none"/>
+<g clip-path="url(#inside)">
+<path d="M 904 650 Q 906 570 936 544 Q 960 520 984 544 Q 1014 570 1016 650 Z" fill="#ff7d8c" stroke-width="8"/>
+<path d="M 840 480 L 1080 480 L 1080 538 Q 960 550 840 538 Z" fill="#fff" stroke="none"/>
+</g>
+<path d="M 880 528 Q 960 512 1040 528 Q 1034 628 960 634 Q 886 628 880 528 Z" fill="none"/>
+</g>
+</g>
+</svg>
