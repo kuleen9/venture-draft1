@@ -20,9 +20,16 @@ Runs locally on Windows with free and open-source tools.
 
 The Kokoro model downloads into `models/` on first use.
 
+## Use
+
+| Command | Result |
+|---|---|
+| `.\.venv\Scripts\python.exe pipeline\preview.py` | Character review sheets in `build/` |
+| `.\.venv\Scripts\python.exe pipeline\voice.py` | `script.txt` spoken, in `build/voice.wav` |
+
+The voice and speed are set in `config.toml`.
+
 ## Status
 
-Setup and the character (Nodi, see `character/concept.md`) are done. Voice, lip sync
-and render are not built yet.
-
-`python pipeline/preview.py` rebuilds the character review sheets in `build/`.
+Setup, character (Nodi, see `character/concept.md`) and voice are done. Lip sync and
+render are not finished yet.

@@ -13,3 +13,13 @@ ffmpeg = "ffmpeg"
 [paths]
 models = "models"
 build = "build"
+
+[voice]
+# The first letter is the accent (a = American, b = British).
+name = "am_michael"
+speed = 1.0
+
+[audio]
+# Applied at the render stage. The true-peak ceiling keeps it from clipping.
+loudness_lufs = -14
+true_peak_db = -1.5
